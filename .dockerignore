@@ -1,0 +1,15 @@
+# NEVER bake credentials into the image
+.env
+
+# Python noise
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dev/tooling artifacts
+.git/
+.gitignore
+*.egg-info/
+dist/
+build/
